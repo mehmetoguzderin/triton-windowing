@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: CC0-1.0
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "triton-windowing"
+version = "0.1.0"
+description = "OpenGL SSBO <-> CUDA <-> Torch <-> Triton demo with imgui_bundle UI and sphere raytracing"
+readme = { file = "README.adoc", content-type = "text/plain" }
+requires-python = ">=3.10"
+license = { text = "CC0-1.0" }
+authors = [{ name = "Mehmet Oguz Derin" }]
+dependencies = [
+  "numpy>=1.26",
+  "glfw>=2.6",
+  "PyOpenGL>=3.1.7",
+  "imgui-bundle>=1.0",
+  "rich>=13.7",
+]
+
+[project.optional-dependencies]
+cuda = [
+  "cuda-python>=12.0",
+  "cupy-cuda12x>=13.0",
+]
+dev = [
+  "pre-commit>=3.7",
+  "pytest>=8.0",
+  "ruff>=0.6",
+  "pyright>=1.1",
+]
+
+[project.scripts]
+triton-windowing = "triton_windowing.app:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF"]
+ignore = ["E203", "E266"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

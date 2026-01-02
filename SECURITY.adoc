@@ -1,0 +1,19 @@
+= Security Policy
+:toc:
+
+== Supported Versions
+
+This is a demo project. Security fixes are provided on a best-effort basis.
+
+== Reporting a Vulnerability
+
+If you believe you have found a security vulnerability:
+
+. Do not open a public issue with exploit details.
+. Prefer GitHub Security Advisories (private) if available.
+. Otherwise, open a minimal issue describing impact without sensitive details.
+
+== Scope
+
+This project interfaces with GPU drivers and native graphics/CUDA libraries. Misconfiguration
+can lead to crashes or GPU resets. Use at your own risk.

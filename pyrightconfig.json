@@ -1,0 +1,16 @@
+{
+  "include": ["src", "tests"],
+  "exclude": [".venv", "build", "dist", "**/__pycache__"],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "strict",
+  "reportMissingTypeStubs": false,
+  "reportUnknownMemberType": false,
+  "reportUnknownVariableType": false,
+  "reportUnknownArgumentType": false,
+  "reportMissingImports": false,
+  "reportUnknownParameterType": false,
+  "reportMissingParameterType": false,
+  "reportUntypedFunctionDecorator": false,
+  "reportIndexIssue": false,
+  "reportUnusedImport": false
+}
